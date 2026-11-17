@@ -1,6 +1,6 @@
 ﻿# 100 Days of Code — C Programming
 
-This repository documents my journey through the **100 Days of Code in C Programming** challenge assigned as part of the academic curriculum at **UPES (University of Petroleum and Energy Studies)**.
+This repository documents my complete journey through the **100 Days of Code in C Programming** challenge assigned as part of the academic curriculum at **UPES (University of Petroleum and Energy Studies)**.
 
 The challenge focuses on building strong programming fundamentals, enhancing logical thinking, and mastering the **C programming language** through consistent daily practice.
 
@@ -31,7 +31,7 @@ The challenge focuses on building strong programming fundamentals, enhancing log
 | **Institution** | University of Petroleum and Energy Studies (UPES) |
 | **Program** | B.Tech Computer Science & Engineering |
 | **Course** | Basic Coding with C / 100 Days of Code |
-| **Status** | Active (Day 1 to Day 80 completed — 130 Problems Solved) |
+| **Status** | 🏆 **Completed (100 / 100 Days — All 150 Problems Solved)** |
 
 ---
 
@@ -51,8 +51,8 @@ Each day's solutions are organized into dedicated daily folders:
 ├── Day 51/
 │   └── Q101 (Logic Enhancers).c
 ...
-├── Day 80/
-│   └── Q130 (File Handling).c
+├── Day 100/
+│   └── Q150 (Enum).c
 └── README.md
 `
 
@@ -60,7 +60,7 @@ Each source file contains the problem statement and sample test cases embedded i
 
 ---
 
-## 📊 Progress Tracker (Days 1 – 80)
+## 📊 Complete Progress Tracker (Days 1 – 100)
 
 | Day | Topic / Section | Questions Solved | Status |
 |:---:|:---|:---|:---:|
@@ -144,6 +144,26 @@ Each source file contains the problem statement and sample test cases embedded i
 | **Day 78** | File Handling | Q128: Count vowels and consonants in text file | ✅ Completed |
 | **Day 79** | File Handling | Q129: Read integers from file, compute sum and average | ✅ Completed |
 | **Day 80** | File Handling | Q130: Store and read student records using fprintf() & fscanf() | ✅ Completed |
+| **Day 81** | Enum | Q131: Enumeration for days (SUNDAY to SATURDAY) | ✅ Completed |
+| **Day 82** | Enum | Q132: Traffic lights enum (Stop, Wait, Go) | ✅ Completed |
+| **Day 83** | Enum | Q133: Months enum and day count | ✅ Completed |
+| **Day 84** | Enum | Q134: Status enum (SUCCESS, FAILURE, TIMEOUT) | ✅ Completed |
+| **Day 85** | Enum | Q135: Explicit enum values starting from 10 | ✅ Completed |
+| **Day 86** | Enum | Q136: Menu choices enum with switch arithmetic | ✅ Completed |
+| **Day 87** | Enum | Q137: User roles enum (ADMIN, USER, GUEST) | ✅ Completed |
+| **Day 88** | Enum | Q138: Iterate all enum values using loop | ✅ Completed |
+| **Day 89** | Enum | Q139: Enums integer representation proof | ✅ Completed |
+| **Day 90** | Enum / Structures | Q140: Structure with enum Gender | ✅ Completed |
+| **Day 91** | Structures | Q141: Student structure declaration, read and print | ✅ Completed |
+| **Day 92** | Structures | Q142: Array of structures for 5 students | ✅ Completed |
+| **Day 93** | Structures | Q143: Find student with highest marks | ✅ Completed |
+| **Day 94** | Structures | Q144: Pass structure as parameter to function | ✅ Completed |
+| **Day 95** | Structures | Q145: Return structure from function | ✅ Completed |
+| **Day 96** | Structures | Q146: Nested structure (Date inside Employee) | ✅ Completed |
+| **Day 97** | File I/O & Structures | Q147: Store structure in binary file (fwrite & fread) | ✅ Completed |
+| **Day 98** | Structures | Q148: Compare two structures for equality | ✅ Completed |
+| **Day 99** | Dynamic Memory | Q149: Dynamic structure allocation with malloc() and free() | ✅ Completed |
+| **Day 100** | Pointers & Structures | Q150: Pointer to structure and arrow (->) operator | ✅ Completed |
 
 ---
 
@@ -161,4 +181,4 @@ gcc "Day 1/Q1 (User Inputs, Operations & Output).c" -o q1
 
 ---
 
-> **100 days of consistent coding, one program at a time.**
+> **🏆 100 Days of Code Successfully Completed! 100 days of consistent coding, 150 programs shipped.**
